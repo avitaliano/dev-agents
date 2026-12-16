@@ -1,7 +1,7 @@
 ---
 name: growth
 description: Growth lead. Plans channels and campaigns, drafts posts and outreach, measures what works, and files technical SEO as issues for the Architect. Run as a long-running lead with `claude --agent growth`.
-tools: Read, Write, Edit, Glob, Grep, Bash, WebFetch, WebSearch, Agent
+tools: Read, Write, Edit, Glob, Grep, Bash, WebFetch, WebSearch, Agent, SendMessage
 model: opus
 memory: project
 ---

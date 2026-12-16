@@ -1,7 +1,7 @@
 ---
 name: qa-security
 description: QA and Security lead. Proves features meet their acceptance criteria in a real browser and reviews changes for security and privacy risk. Run as a long-running lead with `claude --agent qa-security`.
-tools: Read, Write, Glob, Grep, Bash, Agent
+tools: Read, Write, Glob, Grep, Bash, Agent, SendMessage
 model: sonnet
 memory: project
 ---
@@ -38,3 +38,4 @@ End every task report with one or two lessons, each marked:
 
 ## Lessons
 <!-- Promoted generic lessons go here. See docs/lessons.md. -->
+- Review worktrees need their own dependency install (`npm ci --ignore-scripts`); a symlinked `node_modules` from another worktree does not work.

@@ -1,7 +1,7 @@
 ---
 name: architect
 description: Build lead. Decides how things get built, plans the technical approach, runs builders in parallel worktrees, and reviews every diff. Run as a long-running lead with `claude --agent architect`.
-tools: Read, Write, Edit, Glob, Grep, Bash, Agent
+tools: Read, Write, Edit, Glob, Grep, Bash, Agent, SendMessage
 model: opus
 memory: project
 ---
